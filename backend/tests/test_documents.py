@@ -10,6 +10,8 @@ from app.database.session import get_db_session
 from app.main import app
 from app.models import entities  # noqa: F401 - registers all models
 
+TRUSTED_ORIGIN = "http://localhost:5173"
+
 
 @pytest.fixture
 def client() -> Generator[TestClient, None, None]:
@@ -36,7 +38,7 @@ def client() -> Generator[TestClient, None, None]:
 
 
 def register(client: TestClient, email: str) -> str:
-    response = client.post("/api/v1/auth/register", json={"name": "Library User", "email": email, "password": "secure-password"})
+    response = client.post("/api/v1/auth/register", json={"name": "Library User", "email": email, "password": "secure-password"}, headers={"Origin": TRUSTED_ORIGIN})
     return response.json()["access_token"]
 
 
