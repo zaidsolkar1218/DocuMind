@@ -1,0 +1,49 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+.vite/
+storage/*
+!storage/.gitkeep
+.chroma/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+*.log
+*.db
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+
+# Local Docker configuration
+.docker-config/
+
+# Local development caches
+.ruff_cache/
+.pytest_cache/
+
+# Backend uploaded documents and local data
+backend/storage/
+backend/.chroma/
+backend/.venv/
+
+# Local database and SQLite files
+*.sqlite
+*.sqlite3
+
+
+# Generated Playwright artifacts
+frontend/test-results/
+frontend/playwright-report/
+docs/qa/playwright-results.json
+
+# Internal deployment audit reports
+CLOUD_DEPLOYMENT_AUDIT.txt
+CLOUD_DEPLOYMENT_TECHNICAL_AUDIT.txt

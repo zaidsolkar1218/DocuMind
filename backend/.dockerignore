@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+tests/
+documind.db
+.ruff_cache/
+.pytest_cache/
